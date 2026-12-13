@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-09T20:25:03Z",
- "date": "2026-12-09",
+ "updated": "2026-12-13T17:15:05Z",
+ "date": "2026-12-13",
  "servers": {
   "atlanta": {
    "file": "data/atlanta.json",
    "codes": 26,
    "size_kb": 1481,
-   "sha": "0fde592d9441200b",
-   "date": "2026-12-09"
+   "sha": "f8946228d5cc97a8",
+   "date": "2026-12-13"
   },
   "boston": {
    "file": "data/boston.json",
    "codes": 41,
-   "size_kb": 1924,
-   "sha": "2d099e4726f14d6e",
-   "date": "2026-12-09"
+   "size_kb": 2162,
+   "sha": "43dc6bf55f360757",
+   "date": "2026-12-13"
   },
   "chicago": {
    "file": "data/chicago.json",
    "codes": 41,
    "size_kb": 1156,
-   "sha": "42a0c2a370dbc55c",
-   "date": "2026-12-09"
+   "sha": "fb81dc6137f8364a",
+   "date": "2026-12-13"
   },
   "dallas": {
    "file": "data/dallas.json",
    "codes": 34,
    "size_kb": 1951,
-   "sha": "d3125ef5d9e7814d",
-   "date": "2026-12-09"
+   "sha": "cbaacb9ca487162c",
+   "date": "2026-12-13"
   },
   "denver": {
    "file": "data/denver.json",
    "codes": 30,
-   "size_kb": 1574,
-   "sha": "2dd57676b3733ac2",
-   "date": "2026-12-09"
+   "size_kb": 1575,
+   "sha": "223756d9deec8881",
+   "date": "2026-12-13"
   },
   "detroit": {
    "file": "data/detroit.json",
@@ -46,17 +46,17 @@
   },
   "houston": {
    "file": "data/houston.json",
-   "codes": 30,
-   "size_kb": 1859,
-   "sha": "712e3eea3edf3709",
-   "date": "2026-12-09"
+   "codes": 29,
+   "size_kb": 1853,
+   "sha": "dd1bb6d86dedc5b3",
+   "date": "2026-12-13"
   },
   "lasvegas": {
    "file": "data/lasvegas.json",
    "codes": 27,
-   "size_kb": 1423,
-   "sha": "f51b8c27bd841b1d",
-   "date": "2026-12-09"
+   "size_kb": 1425,
+   "sha": "ac9ec22ed49c5b78",
+   "date": "2026-12-13"
   },
   "losangeles": {
    "file": "data/losangeles.json",
@@ -75,16 +75,16 @@
   "miami": {
    "file": "data/miami.json",
    "codes": 27,
-   "size_kb": 1416,
-   "sha": "ccfe24dc85679d9b",
-   "date": "2026-12-09"
+   "size_kb": 1429,
+   "sha": "363bc64518d55eee",
+   "date": "2026-12-13"
   },
   "newyork": {
    "file": "data/newyork.json",
    "codes": 37,
    "size_kb": 2035,
-   "sha": "4e2852f64a729dfc",
-   "date": "2026-12-09"
+   "sha": "eac9fab7e62ad9d2",
+   "date": "2026-12-13"
   },
   "orlando": {
    "file": "data/orlando.json",
@@ -111,8 +111,8 @@
    "file": "data/rules.json",
    "codes": 19,
    "size_kb": 355,
-   "sha": "4cf1348e3b7f8d00",
-   "date": "2026-12-09"
+   "sha": "8af8354ae4d11d7c",
+   "date": "2026-12-13"
   },
   "sandiego": {
    "file": "data/sandiego.json",
@@ -131,9 +131,9 @@
   "seattle": {
    "file": "data/seattle.json",
    "codes": 28,
-   "size_kb": 1463,
-   "sha": "b64810090d040295",
-   "date": "2026-12-09"
+   "size_kb": 1464,
+   "sha": "47f506ba1e76d4ed",
+   "date": "2026-12-13"
   },
   "washington": {
    "file": "data/washington.json",
